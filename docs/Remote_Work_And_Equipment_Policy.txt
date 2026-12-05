@@ -1,0 +1,13 @@
+# Remote Work and Equipment Policy (HR-REM-03)
+
+## Hybrid and Remote Eligibility
+Engineering and Product teams operate on a hybrid schedule with Tuesday and Thursday as anchor in-office days, unless hired as a designated fully remote employee. Fully remote employees may work from outside their home country for up to 30 calendar days per year with prior manager and Legal approval to avoid tax nexus issues.
+
+## Home Office Stipend
+New full-time employees receive a one-time $1,000 USD home office setup stipend during their first 90 days. Eligible items include ergonomic chairs, standing desks, external monitors, and noise-canceling headsets. The stipend does not cover personal smartphones or home renovation costs.
+
+## Internet and Coworking Reimbursement
+Remote employees may expense up to $80 USD per month for high-speed home internet. If an employee's home internet experiences an outage, up to $40 USD per day may be expensed for a local coworking day pass without prior manager approval.
+
+## Core Collaboration Hours
+All employees, regardless of time zone, are expected to be available on Slack and Zoom during core collaboration hours from 10:00 AM to 3:00 PM local hub time (IST for Bengaluru, PT for San Francisco).

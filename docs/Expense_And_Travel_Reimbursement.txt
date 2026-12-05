@@ -1,0 +1,13 @@
+# Expense and Travel Reimbursement Policy (FIN-EXP-02)
+
+## Meal and Per Diem Allowances
+Employees traveling for approved business trips are eligible for a daily meal per diem of $75 USD for domestic travel and $100 USD for international travel. Alcohol purchases are not eligible for reimbursement unless part of an approved client dinner pre-authorized by a VP.
+
+## Flights and Lodging
+For flights under 6 hours, employees must book Economy class. Premium Economy may be booked for international flights exceeding 6 consecutive hours. Hotel accommodations are capped at $250 USD per night in standard cities and $350 USD per night in Tier-1 metro areas (San Francisco, New York, London, Bengaluru).
+
+## Submission Deadlines and Forms
+All expense reports must be submitted within 30 days of the transaction date using internal form EXP-FORM-12 in the finance portal. Itemized receipts are mandatory for any single expense exceeding $25 USD. Late submissions beyond 60 days require CFO exception sign-off.
+
+## Mileage and Ground Transport
+Personal vehicle mileage for business travel is reimbursed at $0.67 per mile. Ride-share services (Uber/Lyft) and airport rail transit are fully reimbursable when traveling between the airport, hotel, and client office.

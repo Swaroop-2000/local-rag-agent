@@ -1,0 +1,1406 @@
+{
+  "e2e_llm_latency": {
+    "sample_size": 5,
+    "avg_e2e_ms": 30417.7,
+    "p50_e2e_ms": 30085.8
+  },
+  "results": [
+    {
+      "config": "Vector (chunk=200)",
+      "n_questions": 28,
+      "doc_hit_at_1": 96.4,
+      "doc_hit_at_4": 100.0,
+      "doc_mrr": 0.982,
+      "fact_hit_at_1": 50.0,
+      "fact_hit_at_4": 92.9,
+      "fact_mrr": 0.693,
+      "avg_latency_ms": 89.1,
+      "p50_latency_ms": 82.6,
+      "p95_latency_ms": 141.0,
+      "failures_count": 14,
+      "failures": [
+        {
+          "id": 5,
+          "category": "paraphrase",
+          "question": "Why are text-message verification codes banned for login?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "SIM-swapping",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Incident_Response_Runbook.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 6,
+          "category": "exact_code",
+          "question": "ERR-AUTH-403",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "cert-renew --force",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 8,
+          "category": "paraphrase",
+          "question": "Can I plug a thumb drive into my work MacBook?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "blocked",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "IT_Security_And_Access_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 11,
+          "category": "cross_doc_overlap",
+          "question": "Who signs off on an expense claim filed 65 days after the purchase?",
+          "expected_doc": "Expense_And_Travel_Reimbursement.txt",
+          "expected_fact": "CFO",
+          "retrieved_top4_docs": [
+            "Expense_And_Travel_Reimbursement.txt",
+            "Expense_And_Travel_Reimbursement.txt",
+            "Incident_Response_Runbook.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 15,
+          "category": "paraphrase",
+          "question": "My home Wi-Fi went down\u2014can I expense a local WeWork day pass without asking my manager?",
+          "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+          "expected_fact": "$40",
+          "retrieved_top4_docs": [
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Company_Leave_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 16,
+          "category": "paraphrase",
+          "question": "Can I use my $1,000 setup allowance to buy an iPhone?",
+          "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+          "expected_fact": "smartphones",
+          "retrieved_top4_docs": [
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 2,
+          "fact_rank": 3
+        },
+        {
+          "id": 17,
+          "category": "semantic",
+          "question": "How fast must on-call acknowledge a P0 outage?",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "15 minutes",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Incident_Response_Runbook.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 18,
+          "category": "exact_code",
+          "question": "INC-PM-04",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "48 hours",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Incident_Response_Runbook.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 3
+        },
+        {
+          "id": 19,
+          "category": "cross_doc_overlap",
+          "question": "What is the GDPR notification deadline after customer PII is exposed?",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "72 hours",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Employee_Onboarding_Checklist.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 20,
+          "category": "paraphrase",
+          "question": "Can I merge my own pull request to main if tests pass?",
+          "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+          "expected_fact": "blocked",
+          "retrieved_top4_docs": [
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 4
+        },
+        {
+          "id": 21,
+          "category": "exact_code",
+          "question": "CMD-ROLLBACK-PROD",
+          "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+          "expected_fact": "#prod-deployments",
+          "retrieved_top4_docs": [
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 22,
+          "category": "semantic",
+          "question": "What 5xx error threshold automatically stops a canary deployment?",
+          "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+          "expected_fact": "0.5%",
+          "retrieved_top4_docs": [
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Incident_Response_Runbook.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 23,
+          "category": "paraphrase",
+          "question": "What happens if I forget to pick my health insurance in Rippling during my first month?",
+          "expected_doc": "Employee_Onboarding_Checklist.txt",
+          "expected_fact": "November",
+          "retrieved_top4_docs": [
+            "Employee_Onboarding_Checklist.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Employee_Onboarding_Checklist.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 27,
+          "category": "exact_code",
+          "question": "NDA-STD-2026",
+          "expected_doc": "Vendor_Procurement_And_NDA_Policy.txt",
+          "expected_fact": "3 to 5 business days",
+          "retrieved_top4_docs": [
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Incident_Response_Runbook.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        }
+      ],
+      "chunk_size": 200,
+      "num_chunks": 98,
+      "index_time_ms": 13468.5
+    },
+    {
+      "config": "BM25 (chunk=200)",
+      "n_questions": 28,
+      "doc_hit_at_1": 89.3,
+      "doc_hit_at_4": 92.9,
+      "doc_mrr": 0.905,
+      "fact_hit_at_1": 50.0,
+      "fact_hit_at_4": 67.9,
+      "fact_mrr": 0.574,
+      "avg_latency_ms": 0.5,
+      "p50_latency_ms": 0.5,
+      "p95_latency_ms": 0.7,
+      "failures_count": 14,
+      "failures": [
+        {
+          "id": 5,
+          "category": "paraphrase",
+          "question": "Why are text-message verification codes banned for login?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "SIM-swapping",
+          "retrieved_top4_docs": [
+            "Expense_And_Travel_Reimbursement.txt",
+            "Company_Leave_Policy.txt",
+            "Expense_And_Travel_Reimbursement.txt",
+            "Expense_And_Travel_Reimbursement.txt"
+          ],
+          "doc_rank": null,
+          "fact_rank": null
+        },
+        {
+          "id": 6,
+          "category": "exact_code",
+          "question": "ERR-AUTH-403",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "cert-renew --force",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 7,
+          "category": "cross_doc_overlap",
+          "question": "What is the rotation schedule for service tokens and API credentials?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "90 days",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Expense_And_Travel_Reimbursement.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 8,
+          "category": "paraphrase",
+          "question": "Can I plug a thumb drive into my work MacBook?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "blocked",
+          "retrieved_top4_docs": [
+            "Company_Leave_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": null,
+          "fact_rank": null
+        },
+        {
+          "id": 9,
+          "category": "cross_doc_overlap",
+          "question": "What is the nightly lodging limit when visiting the Bengaluru office?",
+          "expected_doc": "Expense_And_Travel_Reimbursement.txt",
+          "expected_fact": "$350",
+          "retrieved_top4_docs": [
+            "Expense_And_Travel_Reimbursement.txt",
+            "Expense_And_Travel_Reimbursement.txt",
+            "Expense_And_Travel_Reimbursement.txt",
+            "IT_Security_And_Access_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 15,
+          "category": "paraphrase",
+          "question": "My home Wi-Fi went down\u2014can I expense a local WeWork day pass without asking my manager?",
+          "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+          "expected_fact": "$40",
+          "retrieved_top4_docs": [
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Company_Leave_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 16,
+          "category": "paraphrase",
+          "question": "Can I use my $1,000 setup allowance to buy an iPhone?",
+          "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+          "expected_fact": "smartphones",
+          "retrieved_top4_docs": [
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Company_Leave_Policy.txt"
+          ],
+          "doc_rank": 3,
+          "fact_rank": null
+        },
+        {
+          "id": 17,
+          "category": "semantic",
+          "question": "How fast must on-call acknowledge a P0 outage?",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "15 minutes",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Incident_Response_Runbook.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 4
+        },
+        {
+          "id": 19,
+          "category": "cross_doc_overlap",
+          "question": "What is the GDPR notification deadline after customer PII is exposed?",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "72 hours",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 20,
+          "category": "paraphrase",
+          "question": "Can I merge my own pull request to main if tests pass?",
+          "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+          "expected_fact": "blocked",
+          "retrieved_top4_docs": [
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Company_Leave_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 21,
+          "category": "exact_code",
+          "question": "CMD-ROLLBACK-PROD",
+          "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+          "expected_fact": "#prod-deployments",
+          "retrieved_top4_docs": [
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 23,
+          "category": "paraphrase",
+          "question": "What happens if I forget to pick my health insurance in Rippling during my first month?",
+          "expected_doc": "Employee_Onboarding_Checklist.txt",
+          "expected_fact": "November",
+          "retrieved_top4_docs": [
+            "Employee_Onboarding_Checklist.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 27,
+          "category": "exact_code",
+          "question": "NDA-STD-2026",
+          "expected_doc": "Vendor_Procurement_And_NDA_Policy.txt",
+          "expected_fact": "3 to 5 business days",
+          "retrieved_top4_docs": [
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 3
+        },
+        {
+          "id": 28,
+          "category": "cross_doc_overlap",
+          "question": "What compliance audit report must a SaaS vendor have before we buy it?",
+          "expected_doc": "Vendor_Procurement_And_NDA_Policy.txt",
+          "expected_fact": "SOC 2 Type II",
+          "retrieved_top4_docs": [
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "Employee_Onboarding_Checklist.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        }
+      ],
+      "chunk_size": 200,
+      "num_chunks": 98,
+      "index_time_ms": 13468.5
+    },
+    {
+      "config": "Hybrid Vector+BM25 RRF (chunk=200)",
+      "n_questions": 28,
+      "doc_hit_at_1": 92.9,
+      "doc_hit_at_4": 100.0,
+      "doc_mrr": 0.964,
+      "fact_hit_at_1": 46.4,
+      "fact_hit_at_4": 92.9,
+      "fact_mrr": 0.652,
+      "avg_latency_ms": 92.3,
+      "p50_latency_ms": 92.8,
+      "p95_latency_ms": 122.4,
+      "failures_count": 15,
+      "failures": [
+        {
+          "id": 5,
+          "category": "paraphrase",
+          "question": "Why are text-message verification codes banned for login?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "SIM-swapping",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "Expense_And_Travel_Reimbursement.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Company_Leave_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 3
+        },
+        {
+          "id": 6,
+          "category": "exact_code",
+          "question": "ERR-AUTH-403",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "cert-renew --force",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "IT_Security_And_Access_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 7,
+          "category": "cross_doc_overlap",
+          "question": "What is the rotation schedule for service tokens and API credentials?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "90 days",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "Incident_Response_Runbook.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 3
+        },
+        {
+          "id": 8,
+          "category": "paraphrase",
+          "question": "Can I plug a thumb drive into my work MacBook?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "blocked",
+          "retrieved_top4_docs": [
+            "Remote_Work_And_Equipment_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Company_Leave_Policy.txt",
+            "IT_Security_And_Access_Policy.txt"
+          ],
+          "doc_rank": 2,
+          "fact_rank": 4
+        },
+        {
+          "id": 9,
+          "category": "cross_doc_overlap",
+          "question": "What is the nightly lodging limit when visiting the Bengaluru office?",
+          "expected_doc": "Expense_And_Travel_Reimbursement.txt",
+          "expected_fact": "$350",
+          "retrieved_top4_docs": [
+            "Expense_And_Travel_Reimbursement.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Expense_And_Travel_Reimbursement.txt",
+            "Expense_And_Travel_Reimbursement.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 3
+        },
+        {
+          "id": 15,
+          "category": "paraphrase",
+          "question": "My home Wi-Fi went down\u2014can I expense a local WeWork day pass without asking my manager?",
+          "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+          "expected_fact": "$40",
+          "retrieved_top4_docs": [
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Company_Leave_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 16,
+          "category": "paraphrase",
+          "question": "Can I use my $1,000 setup allowance to buy an iPhone?",
+          "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+          "expected_fact": "smartphones",
+          "retrieved_top4_docs": [
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 2,
+          "fact_rank": null
+        },
+        {
+          "id": 17,
+          "category": "semantic",
+          "question": "How fast must on-call acknowledge a P0 outage?",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "15 minutes",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 18,
+          "category": "exact_code",
+          "question": "INC-PM-04",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "48 hours",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 19,
+          "category": "cross_doc_overlap",
+          "question": "What is the GDPR notification deadline after customer PII is exposed?",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "72 hours",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Employee_Onboarding_Checklist.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 3
+        },
+        {
+          "id": 20,
+          "category": "paraphrase",
+          "question": "Can I merge my own pull request to main if tests pass?",
+          "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+          "expected_fact": "blocked",
+          "retrieved_top4_docs": [
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 3
+        },
+        {
+          "id": 21,
+          "category": "exact_code",
+          "question": "CMD-ROLLBACK-PROD",
+          "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+          "expected_fact": "#prod-deployments",
+          "retrieved_top4_docs": [
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 22,
+          "category": "semantic",
+          "question": "What 5xx error threshold automatically stops a canary deployment?",
+          "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+          "expected_fact": "0.5%",
+          "retrieved_top4_docs": [
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 23,
+          "category": "paraphrase",
+          "question": "What happens if I forget to pick my health insurance in Rippling during my first month?",
+          "expected_doc": "Employee_Onboarding_Checklist.txt",
+          "expected_fact": "November",
+          "retrieved_top4_docs": [
+            "Employee_Onboarding_Checklist.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 27,
+          "category": "exact_code",
+          "question": "NDA-STD-2026",
+          "expected_doc": "Vendor_Procurement_And_NDA_Policy.txt",
+          "expected_fact": "3 to 5 business days",
+          "retrieved_top4_docs": [
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 3
+        }
+      ],
+      "chunk_size": 200,
+      "num_chunks": 98,
+      "index_time_ms": 13468.5
+    },
+    {
+      "config": "Hybrid + FlashRank Rerank (chunk=200)",
+      "n_questions": 28,
+      "doc_hit_at_1": 100.0,
+      "doc_hit_at_4": 100.0,
+      "doc_mrr": 1.0,
+      "fact_hit_at_1": 64.3,
+      "fact_hit_at_4": 92.9,
+      "fact_mrr": 0.762,
+      "avg_latency_ms": 417.8,
+      "p50_latency_ms": 405.2,
+      "p95_latency_ms": 526.9,
+      "failures_count": 10,
+      "failures": [
+        {
+          "id": 6,
+          "category": "exact_code",
+          "question": "ERR-AUTH-403",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "cert-renew --force",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 8,
+          "category": "paraphrase",
+          "question": "Can I plug a thumb drive into my work MacBook?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "blocked",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "IT_Security_And_Access_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 3
+        },
+        {
+          "id": 15,
+          "category": "paraphrase",
+          "question": "My home Wi-Fi went down\u2014can I expense a local WeWork day pass without asking my manager?",
+          "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+          "expected_fact": "$40",
+          "retrieved_top4_docs": [
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Expense_And_Travel_Reimbursement.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 16,
+          "category": "paraphrase",
+          "question": "Can I use my $1,000 setup allowance to buy an iPhone?",
+          "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+          "expected_fact": "smartphones",
+          "retrieved_top4_docs": [
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 4
+        },
+        {
+          "id": 17,
+          "category": "semantic",
+          "question": "How fast must on-call acknowledge a P0 outage?",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "15 minutes",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 19,
+          "category": "cross_doc_overlap",
+          "question": "What is the GDPR notification deadline after customer PII is exposed?",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "72 hours",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "Incident_Response_Runbook.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 20,
+          "category": "paraphrase",
+          "question": "Can I merge my own pull request to main if tests pass?",
+          "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+          "expected_fact": "blocked",
+          "retrieved_top4_docs": [
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 21,
+          "category": "exact_code",
+          "question": "CMD-ROLLBACK-PROD",
+          "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+          "expected_fact": "#prod-deployments",
+          "retrieved_top4_docs": [
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 23,
+          "category": "paraphrase",
+          "question": "What happens if I forget to pick my health insurance in Rippling during my first month?",
+          "expected_doc": "Employee_Onboarding_Checklist.txt",
+          "expected_fact": "November",
+          "retrieved_top4_docs": [
+            "Employee_Onboarding_Checklist.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 27,
+          "category": "exact_code",
+          "question": "NDA-STD-2026",
+          "expected_doc": "Vendor_Procurement_And_NDA_Policy.txt",
+          "expected_fact": "3 to 5 business days",
+          "retrieved_top4_docs": [
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 4
+        }
+      ],
+      "chunk_size": 200,
+      "num_chunks": 98,
+      "index_time_ms": 13468.5
+    },
+    {
+      "config": "Vector (chunk=500)",
+      "n_questions": 28,
+      "doc_hit_at_1": 96.4,
+      "doc_hit_at_4": 100.0,
+      "doc_mrr": 0.982,
+      "fact_hit_at_1": 89.3,
+      "fact_hit_at_4": 100.0,
+      "fact_mrr": 0.946,
+      "avg_latency_ms": 142.2,
+      "p50_latency_ms": 139.7,
+      "p95_latency_ms": 199.8,
+      "failures_count": 3,
+      "failures": [
+        {
+          "id": 7,
+          "category": "cross_doc_overlap",
+          "question": "What is the rotation schedule for service tokens and API credentials?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "90 days",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Employee_Onboarding_Checklist.txt"
+          ],
+          "doc_rank": 2,
+          "fact_rank": 2
+        },
+        {
+          "id": 17,
+          "category": "semantic",
+          "question": "How fast must on-call acknowledge a P0 outage?",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "15 minutes",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 18,
+          "category": "exact_code",
+          "question": "INC-PM-04",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "48 hours",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "IT_Security_And_Access_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        }
+      ],
+      "chunk_size": 500,
+      "num_chunks": 30,
+      "index_time_ms": 8130.3
+    },
+    {
+      "config": "BM25 (chunk=500)",
+      "n_questions": 28,
+      "doc_hit_at_1": 92.9,
+      "doc_hit_at_4": 96.4,
+      "doc_mrr": 0.946,
+      "fact_hit_at_1": 82.1,
+      "fact_hit_at_4": 92.9,
+      "fact_mrr": 0.869,
+      "avg_latency_ms": 0.3,
+      "p50_latency_ms": 0.3,
+      "p95_latency_ms": 0.4,
+      "failures_count": 5,
+      "failures": [
+        {
+          "id": 5,
+          "category": "paraphrase",
+          "question": "Why are text-message verification codes banned for login?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "SIM-swapping",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "Expense_And_Travel_Reimbursement.txt",
+            "Company_Leave_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 8,
+          "category": "paraphrase",
+          "question": "Can I plug a thumb drive into my work MacBook?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "blocked",
+          "retrieved_top4_docs": [
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Company_Leave_Policy.txt",
+            "Incident_Response_Runbook.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt"
+          ],
+          "doc_rank": null,
+          "fact_rank": null
+        },
+        {
+          "id": 9,
+          "category": "cross_doc_overlap",
+          "question": "What is the nightly lodging limit when visiting the Bengaluru office?",
+          "expected_doc": "Expense_And_Travel_Reimbursement.txt",
+          "expected_fact": "$350",
+          "retrieved_top4_docs": [
+            "Expense_And_Travel_Reimbursement.txt",
+            "Expense_And_Travel_Reimbursement.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 16,
+          "category": "paraphrase",
+          "question": "Can I use my $1,000 setup allowance to buy an iPhone?",
+          "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+          "expected_fact": "smartphones",
+          "retrieved_top4_docs": [
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "Company_Leave_Policy.txt"
+          ],
+          "doc_rank": 2,
+          "fact_rank": 2
+        },
+        {
+          "id": 17,
+          "category": "semantic",
+          "question": "How fast must on-call acknowledge a P0 outage?",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "15 minutes",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 3
+        }
+      ],
+      "chunk_size": 500,
+      "num_chunks": 30,
+      "index_time_ms": 8130.3
+    },
+    {
+      "config": "Hybrid Vector+BM25 RRF (chunk=500)",
+      "n_questions": 28,
+      "doc_hit_at_1": 92.9,
+      "doc_hit_at_4": 100.0,
+      "doc_mrr": 0.964,
+      "fact_hit_at_1": 82.1,
+      "fact_hit_at_4": 100.0,
+      "fact_mrr": 0.896,
+      "avg_latency_ms": 142.0,
+      "p50_latency_ms": 135.4,
+      "p95_latency_ms": 197.6,
+      "failures_count": 5,
+      "failures": [
+        {
+          "id": 5,
+          "category": "paraphrase",
+          "question": "Why are text-message verification codes banned for login?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "SIM-swapping",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Expense_And_Travel_Reimbursement.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 3
+        },
+        {
+          "id": 7,
+          "category": "cross_doc_overlap",
+          "question": "What is the rotation schedule for service tokens and API credentials?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "90 days",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "IT_Security_And_Access_Policy.txt"
+          ],
+          "doc_rank": 2,
+          "fact_rank": 2
+        },
+        {
+          "id": 8,
+          "category": "paraphrase",
+          "question": "Can I plug a thumb drive into my work MacBook?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "blocked",
+          "retrieved_top4_docs": [
+            "Remote_Work_And_Equipment_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "IT_Security_And_Access_Policy.txt"
+          ],
+          "doc_rank": 2,
+          "fact_rank": 4
+        },
+        {
+          "id": 17,
+          "category": "semantic",
+          "question": "How fast must on-call acknowledge a P0 outage?",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "15 minutes",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Incident_Response_Runbook.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 18,
+          "category": "exact_code",
+          "question": "INC-PM-04",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "48 hours",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "IT_Security_And_Access_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        }
+      ],
+      "chunk_size": 500,
+      "num_chunks": 30,
+      "index_time_ms": 8130.3
+    },
+    {
+      "config": "Hybrid + FlashRank Rerank (chunk=500)",
+      "n_questions": 28,
+      "doc_hit_at_1": 100.0,
+      "doc_hit_at_4": 100.0,
+      "doc_mrr": 1.0,
+      "fact_hit_at_1": 96.4,
+      "fact_hit_at_4": 100.0,
+      "fact_mrr": 0.982,
+      "avg_latency_ms": 655.2,
+      "p50_latency_ms": 610.3,
+      "p95_latency_ms": 907.9,
+      "failures_count": 1,
+      "failures": [
+        {
+          "id": 17,
+          "category": "semantic",
+          "question": "How fast must on-call acknowledge a P0 outage?",
+          "expected_doc": "Incident_Response_Runbook.txt",
+          "expected_fact": "15 minutes",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt",
+            "Incident_Response_Runbook.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        }
+      ],
+      "chunk_size": 500,
+      "num_chunks": 30,
+      "index_time_ms": 8130.3
+    },
+    {
+      "config": "Vector (chunk=1000)",
+      "n_questions": 28,
+      "doc_hit_at_1": 92.9,
+      "doc_hit_at_4": 96.4,
+      "doc_mrr": 0.946,
+      "fact_hit_at_1": 92.9,
+      "fact_hit_at_4": 92.9,
+      "fact_mrr": 0.929,
+      "avg_latency_ms": 122.4,
+      "p50_latency_ms": 110.7,
+      "p95_latency_ms": 161.8,
+      "failures_count": 2,
+      "failures": [
+        {
+          "id": 7,
+          "category": "cross_doc_overlap",
+          "question": "What is the rotation schedule for service tokens and API credentials?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "90 days",
+          "retrieved_top4_docs": [
+            "Remote_Work_And_Equipment_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Employee_Onboarding_Checklist.txt"
+          ],
+          "doc_rank": 2,
+          "fact_rank": null
+        },
+        {
+          "id": 24,
+          "category": "cross_doc_overlap",
+          "question": "Why is my access to production databases still blocked after Day 1?",
+          "expected_doc": "Employee_Onboarding_Checklist.txt",
+          "expected_fact": "Security Awareness Training",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Incident_Response_Runbook.txt"
+          ],
+          "doc_rank": null,
+          "fact_rank": null
+        }
+      ],
+      "chunk_size": 1000,
+      "num_chunks": 15,
+      "index_time_ms": 8440.7
+    },
+    {
+      "config": "BM25 (chunk=1000)",
+      "n_questions": 28,
+      "doc_hit_at_1": 89.3,
+      "doc_hit_at_4": 96.4,
+      "doc_mrr": 0.929,
+      "fact_hit_at_1": 82.1,
+      "fact_hit_at_4": 92.9,
+      "fact_mrr": 0.875,
+      "avg_latency_ms": 0.2,
+      "p50_latency_ms": 0.2,
+      "p95_latency_ms": 0.4,
+      "failures_count": 5,
+      "failures": [
+        {
+          "id": 5,
+          "category": "paraphrase",
+          "question": "Why are text-message verification codes banned for login?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "SIM-swapping",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "Expense_And_Travel_Reimbursement.txt",
+            "Company_Leave_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 8,
+          "category": "paraphrase",
+          "question": "Can I plug a thumb drive into my work MacBook?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "blocked",
+          "retrieved_top4_docs": [
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Company_Leave_Policy.txt",
+            "Incident_Response_Runbook.txt",
+            "Vendor_Procurement_And_NDA_Policy.txt"
+          ],
+          "doc_rank": null,
+          "fact_rank": null
+        },
+        {
+          "id": 9,
+          "category": "cross_doc_overlap",
+          "question": "What is the nightly lodging limit when visiting the Bengaluru office?",
+          "expected_doc": "Expense_And_Travel_Reimbursement.txt",
+          "expected_fact": "$350",
+          "retrieved_top4_docs": [
+            "Expense_And_Travel_Reimbursement.txt",
+            "Expense_And_Travel_Reimbursement.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": 2
+        },
+        {
+          "id": 11,
+          "category": "cross_doc_overlap",
+          "question": "Who signs off on an expense claim filed 65 days after the purchase?",
+          "expected_doc": "Expense_And_Travel_Reimbursement.txt",
+          "expected_fact": "CFO",
+          "retrieved_top4_docs": [
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Expense_And_Travel_Reimbursement.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Code_Review_And_Deployment_Guide.txt"
+          ],
+          "doc_rank": 2,
+          "fact_rank": 2
+        },
+        {
+          "id": 16,
+          "category": "paraphrase",
+          "question": "Can I use my $1,000 setup allowance to buy an iPhone?",
+          "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+          "expected_fact": "smartphones",
+          "retrieved_top4_docs": [
+            "Vendor_Procurement_And_NDA_Policy.txt",
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "IT_Security_And_Access_Policy.txt"
+          ],
+          "doc_rank": 2,
+          "fact_rank": 2
+        }
+      ],
+      "chunk_size": 1000,
+      "num_chunks": 15,
+      "index_time_ms": 8440.7
+    },
+    {
+      "config": "Hybrid Vector+BM25 RRF (chunk=1000)",
+      "n_questions": 28,
+      "doc_hit_at_1": 89.3,
+      "doc_hit_at_4": 100.0,
+      "doc_mrr": 0.935,
+      "fact_hit_at_1": 85.7,
+      "fact_hit_at_4": 96.4,
+      "fact_mrr": 0.896,
+      "avg_latency_ms": 137.1,
+      "p50_latency_ms": 132.8,
+      "p95_latency_ms": 194.5,
+      "failures_count": 4,
+      "failures": [
+        {
+          "id": 5,
+          "category": "paraphrase",
+          "question": "Why are text-message verification codes banned for login?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "SIM-swapping",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Employee_Onboarding_Checklist.txt",
+            "Remote_Work_And_Equipment_Policy.txt"
+          ],
+          "doc_rank": 1,
+          "fact_rank": null
+        },
+        {
+          "id": 7,
+          "category": "cross_doc_overlap",
+          "question": "What is the rotation schedule for service tokens and API credentials?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "90 days",
+          "retrieved_top4_docs": [
+            "Incident_Response_Runbook.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Employee_Onboarding_Checklist.txt"
+          ],
+          "doc_rank": 2,
+          "fact_rank": 2
+        },
+        {
+          "id": 8,
+          "category": "paraphrase",
+          "question": "Can I plug a thumb drive into my work MacBook?",
+          "expected_doc": "IT_Security_And_Access_Policy.txt",
+          "expected_fact": "blocked",
+          "retrieved_top4_docs": [
+            "Remote_Work_And_Equipment_Policy.txt",
+            "Company_Leave_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "IT_Security_And_Access_Policy.txt"
+          ],
+          "doc_rank": 3,
+          "fact_rank": 3
+        },
+        {
+          "id": 24,
+          "category": "cross_doc_overlap",
+          "question": "Why is my access to production databases still blocked after Day 1?",
+          "expected_doc": "Employee_Onboarding_Checklist.txt",
+          "expected_fact": "Security Awareness Training",
+          "retrieved_top4_docs": [
+            "IT_Security_And_Access_Policy.txt",
+            "IT_Security_And_Access_Policy.txt",
+            "Code_Review_And_Deployment_Guide.txt",
+            "Employee_Onboarding_Checklist.txt"
+          ],
+          "doc_rank": 3,
+          "fact_rank": 4
+        }
+      ],
+      "chunk_size": 1000,
+      "num_chunks": 15,
+      "index_time_ms": 8440.7
+    },
+    {
+      "config": "Hybrid + FlashRank Rerank (chunk=1000)",
+      "n_questions": 28,
+      "doc_hit_at_1": 100.0,
+      "doc_hit_at_4": 100.0,
+      "doc_mrr": 1.0,
+      "fact_hit_at_1": 100.0,
+      "fact_hit_at_4": 100.0,
+      "fact_mrr": 1.0,
+      "avg_latency_ms": 1432.4,
+      "p50_latency_ms": 1377.8,
+      "p95_latency_ms": 1890.3,
+      "failures_count": 0,
+      "failures": [],
+      "chunk_size": 1000,
+      "num_chunks": 15,
+      "index_time_ms": 8440.7
+    }
+  ]
+}

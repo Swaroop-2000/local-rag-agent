@@ -1,0 +1,13 @@
+# Vendor Procurement and NDA Policy (LEG-VND-07)
+
+## Purchase Order Thresholds
+Software or service purchases under $1,000 USD may be approved by an Engineering Manager. Purchases between $1,000 USD and $5,000 USD require Director approval. Any vendor contract exceeding $5,000 USD annually requires a formal Purchase Order (PO), Finance sign-off, and VP approval.
+
+## Non-Disclosure Agreements (NDAs)
+Before sharing any proprietary architecture diagrams or customer data with an external vendor, a mutual NDA must be executed using the company's standard template NDA-STD-2026. If a vendor insists on using their own NDA paper, Legal Counsel review is mandatory and takes 3 to 5 business days.
+
+## Vendor Security Review
+Any third-party SaaS tool that processes or stores internal company data must hold a valid SOC 2 Type II report or ISO 27001 certification. Vendors without SOC 2 Type II are automatically rejected during procurement.
+
+## Payment Terms
+Standard vendor payment terms are Net-30 from receipt of an approved invoice. Expedited Net-15 terms require written approval from the Controller.

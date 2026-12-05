@@ -1,0 +1,13 @@
+# Code Review and Deployment Guide (ENG-DEV-05)
+
+## Pull Request and Approval Rules
+All changes to the `main` branch require a Pull Request (PR) with at least 2 approving reviews from code owners, passing unit and integration tests, and zero critical SAST security warnings. Self-merging PRs to `main` is strictly blocked by branch protection rules.
+
+## Branch Naming and Commit Standards
+Feature branches must follow the naming convention `feat/<ticket-id>-short-description` and bugfix branches must use `fix/<ticket-id>-short-description`. Squash-and-merge is the default strategy to maintain a clean linear commit history.
+
+## Canary Rollouts and Production Deployment
+Production deployments are automated via GitHub Actions and ArgoCD. Every release first rolls out to a 5% canary fleet for 20 minutes while automated Prometheus checks monitor p99 latency and HTTP 5xx error rates. If error rates exceed 0.5%, the pipeline halts automatically.
+
+## Emergency Rollback Procedure
+If a bad deployment causes production instability after full rollout, the on-call engineer must execute `CMD-ROLLBACK-PROD --revision=previous` from the ops CLI and announce the rollback in `#prod-deployments` on Slack.

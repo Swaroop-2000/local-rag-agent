@@ -1,0 +1,15 @@
+# Incident Response Runbook (OPS-INC-04)
+
+## Severity Classification and SLAs
+- Severity 0 (P0 - Critical): Complete production outage or confirmed customer data breach. Initial response SLA is 15 minutes; status updates every 30 minutes.
+- Severity 1 (P1 - High): Major feature degradation affecting >10% of users. Initial response SLA is 30 minutes; status updates every 60 minutes.
+- Severity 2 (P2 - Medium): Minor non-blocking bug or single-tenant issue with a workaround. Response SLA is 4 business hours.
+
+## Escalation and On-Call Rotation
+The primary on-call engineer is paged via PagerDuty. If unacknowledged after 10 minutes, the alert automatically escalates to the secondary on-call engineer and the Engineering Manager. For P0 security incidents, the CISO and Legal Counsel must be looped in within 1 hour.
+
+## Regulatory Breach Notification
+If a security incident involves unauthorized exposure of Personally Identifiable Information (PII), Legal must notify affected enterprise customers and relevant data protection regulators within 72 hours of confirmation, per GDPR and internal compliance rules.
+
+## Post-Mortem Requirements
+Every P0 and P1 incident requires a blameless post-mortem document completed within 48 hours of resolution using template INC-PM-04. The post-mortem must include a root-cause timeline, detection gaps, and tracked Jira action items.

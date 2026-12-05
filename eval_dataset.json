@@ -1,0 +1,198 @@
+[
+  {
+    "id": 1,
+    "question": "How many days of paid sick leave do employees receive per year?",
+    "expected_doc": "Company_Leave_Policy.txt",
+    "expected_fact": "10 days",
+    "category": "semantic"
+  },
+  {
+    "id": 2,
+    "question": "When is a doctor's note required for taking sick days?",
+    "expected_doc": "Company_Leave_Policy.txt",
+    "expected_fact": "3 consecutive days",
+    "category": "semantic"
+  },
+  {
+    "id": 3,
+    "question": "How much unused annual vacation can I roll over into the following calendar year?",
+    "expected_doc": "Company_Leave_Policy.txt",
+    "expected_fact": "5 days",
+    "category": "semantic"
+  },
+  {
+    "id": 4,
+    "question": "How many weeks of paid time off do secondary caregivers get after adopting a child?",
+    "expected_doc": "Company_Leave_Policy.txt",
+    "expected_fact": "4 weeks",
+    "category": "semantic"
+  },
+  {
+    "id": 5,
+    "question": "Why are text-message verification codes banned for login?",
+    "expected_doc": "IT_Security_And_Access_Policy.txt",
+    "expected_fact": "SIM-swapping",
+    "category": "paraphrase"
+  },
+  {
+    "id": 6,
+    "question": "ERR-AUTH-403",
+    "expected_doc": "IT_Security_And_Access_Policy.txt",
+    "expected_fact": "cert-renew --force",
+    "category": "exact_code"
+  },
+  {
+    "id": 7,
+    "question": "What is the rotation schedule for service tokens and API credentials?",
+    "expected_doc": "IT_Security_And_Access_Policy.txt",
+    "expected_fact": "90 days",
+    "category": "cross_doc_overlap"
+  },
+  {
+    "id": 8,
+    "question": "Can I plug a thumb drive into my work MacBook?",
+    "expected_doc": "IT_Security_And_Access_Policy.txt",
+    "expected_fact": "blocked",
+    "category": "paraphrase"
+  },
+  {
+    "id": 9,
+    "question": "What is the nightly lodging limit when visiting the Bengaluru office?",
+    "expected_doc": "Expense_And_Travel_Reimbursement.txt",
+    "expected_fact": "$350",
+    "category": "cross_doc_overlap"
+  },
+  {
+    "id": 10,
+    "question": "EXP-FORM-12",
+    "expected_doc": "Expense_And_Travel_Reimbursement.txt",
+    "expected_fact": "30 days",
+    "category": "exact_code"
+  },
+  {
+    "id": 11,
+    "question": "Who signs off on an expense claim filed 65 days after the purchase?",
+    "expected_doc": "Expense_And_Travel_Reimbursement.txt",
+    "expected_fact": "CFO",
+    "category": "cross_doc_overlap"
+  },
+  {
+    "id": 12,
+    "question": "When am I allowed to fly Premium Economy instead of Economy?",
+    "expected_doc": "Expense_And_Travel_Reimbursement.txt",
+    "expected_fact": "6 consecutive hours",
+    "category": "semantic"
+  },
+  {
+    "id": 13,
+    "question": "HR-REM-03",
+    "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+    "expected_fact": "Remote Work",
+    "category": "exact_code"
+  },
+  {
+    "id": 14,
+    "question": "How long can a remote engineer work from abroad without triggering tax issues?",
+    "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+    "expected_fact": "30 calendar days",
+    "category": "cross_doc_overlap"
+  },
+  {
+    "id": 15,
+    "question": "My home Wi-Fi went down—can I expense a local WeWork day pass without asking my manager?",
+    "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+    "expected_fact": "$40",
+    "category": "paraphrase"
+  },
+  {
+    "id": 16,
+    "question": "Can I use my $1,000 setup allowance to buy an iPhone?",
+    "expected_doc": "Remote_Work_And_Equipment_Policy.txt",
+    "expected_fact": "smartphones",
+    "category": "paraphrase"
+  },
+  {
+    "id": 17,
+    "question": "How fast must on-call acknowledge a P0 outage?",
+    "expected_doc": "Incident_Response_Runbook.txt",
+    "expected_fact": "15 minutes",
+    "category": "semantic"
+  },
+  {
+    "id": 18,
+    "question": "INC-PM-04",
+    "expected_doc": "Incident_Response_Runbook.txt",
+    "expected_fact": "48 hours",
+    "category": "exact_code"
+  },
+  {
+    "id": 19,
+    "question": "What is the GDPR notification deadline after customer PII is exposed?",
+    "expected_doc": "Incident_Response_Runbook.txt",
+    "expected_fact": "72 hours",
+    "category": "cross_doc_overlap"
+  },
+  {
+    "id": 20,
+    "question": "Can I merge my own pull request to main if tests pass?",
+    "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+    "expected_fact": "blocked",
+    "category": "paraphrase"
+  },
+  {
+    "id": 21,
+    "question": "CMD-ROLLBACK-PROD",
+    "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+    "expected_fact": "#prod-deployments",
+    "category": "exact_code"
+  },
+  {
+    "id": 22,
+    "question": "What 5xx error threshold automatically stops a canary deployment?",
+    "expected_doc": "Code_Review_And_Deployment_Guide.txt",
+    "expected_fact": "0.5%",
+    "category": "semantic"
+  },
+  {
+    "id": 23,
+    "question": "What happens if I forget to pick my health insurance in Rippling during my first month?",
+    "expected_doc": "Employee_Onboarding_Checklist.txt",
+    "expected_fact": "November",
+    "category": "paraphrase"
+  },
+  {
+    "id": 24,
+    "question": "Why is my access to production databases still blocked after Day 1?",
+    "expected_doc": "Employee_Onboarding_Checklist.txt",
+    "expected_fact": "Security Awareness Training",
+    "category": "cross_doc_overlap"
+  },
+  {
+    "id": 25,
+    "question": "How long does the new-hire buddy pairing last?",
+    "expected_doc": "Employee_Onboarding_Checklist.txt",
+    "expected_fact": "6 weeks",
+    "category": "semantic"
+  },
+  {
+    "id": 26,
+    "question": "Who needs to sign off on a $7,500 annual SaaS contract?",
+    "expected_doc": "Vendor_Procurement_And_NDA_Policy.txt",
+    "expected_fact": "VP approval",
+    "category": "paraphrase"
+  },
+  {
+    "id": 27,
+    "question": "NDA-STD-2026",
+    "expected_doc": "Vendor_Procurement_And_NDA_Policy.txt",
+    "expected_fact": "3 to 5 business days",
+    "category": "exact_code"
+  },
+  {
+    "id": 28,
+    "question": "What compliance audit report must a SaaS vendor have before we buy it?",
+    "expected_doc": "Vendor_Procurement_And_NDA_Policy.txt",
+    "expected_fact": "SOC 2 Type II",
+    "category": "cross_doc_overlap"
+  }
+]

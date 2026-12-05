@@ -1,0 +1,13 @@
+# Employee Onboarding Checklist (HR-ONB-06)
+
+## Pre-Boarding and Day 1 Setup
+Before Day 1, IT ships the encrypted corporate laptop and hardware security key. On Day 1 at 9:30 AM, new hires attend IT Orientation to activate their Okta SSO account, configure Slack, and verify 1Password access.
+
+## Benefits Enrollment Window
+Full-time employees must select their health, dental, and vision insurance plans in Rippling within 30 days of their start date. Failure to enroll within the 30-day window defaults the employee to the baseline individual plan until the next open enrollment period in November.
+
+## Mandatory Compliance Training
+All new hires must complete Security Awareness Training, Anti-Harassment Training, and Data Privacy (SOC2/GDPR) modules within their first 14 days. Access to production databases is withheld until Security Awareness Training is marked complete.
+
+## Onboarding Buddy and 90-Day Review
+Every new hire is paired with an Onboarding Buddy from an adjacent team for their first 6 weeks. Managers conduct a formal 30-60-90 day check-in, culminating in the 90-day probation completion review.
